@@ -8,6 +8,13 @@ The project follows [semantic versioning](https://semver.org) loosely: minor
 for new capability, patch for fixes and refinements. Functionality changes are
 expected to come with a version bump.
 
+## 0.16.2
+
+### Added
+
+- Package `PaleoEmu` (fesmc/PaleoEmu, no configuration: kryos builds its
+  Fortran module), in the default set of the `kryos` orchestrator.
+
 ## 0.16.1
 
 ### Changed
