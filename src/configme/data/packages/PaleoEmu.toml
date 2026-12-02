@@ -1,0 +1,15 @@
+# PaleoEmu: emulator of the transient CESM-3Ma simulation (monthly near-surface
+# temperature and precipitation, annual ocean temperature from orbit, CO2 and the
+# Northern Hemisphere ice sheets), in Julia and Fortran. A kryos climate backend
+# (paleoemu=1).
+#
+# Only its Fortran module is built in a host: kryos' `make kryos` runs
+# `make -C PaleoEmu/fortran` with kryos' compiler and fesm-utils (ncio), so the
+# package needs no configuration of its own.
+
+[package]
+name = "PaleoEmu"
+org = "fesmc"
+repo = "PaleoEmu"
+dir = "PaleoEmu"
+config_style = "none"

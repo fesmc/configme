@@ -15,12 +15,14 @@ config_style = "makefile-template"
 
 # The default set installed by `configme install kryos`, in build order: every
 # backend with an adapter in kryos (the default-on ones of kryos' common.mk and
-# the geo backend vilma2 and ice backend PlasticIceSheet, vilma=1 and plastic=1),
+# the geo backend vilma2, the ice backend PlasticIceSheet and the climate backend
+# PaleoEmu, vilma=1, plastic=1 and paleoemu=1),
 # so one install builds any switch combination. FastHydrology (with elsa,
 # tracer) is cloned inside yelmo's checkout via yelmo's `nest` links. kryos'
 # own `make kryos` builds the backend libraries (as yelmox does); configme
 # builds the packages with a [package.build] (fesm-utils, insol, chion,
-# PlasticIceSheet). cism, pism and rembo1 join when their adapters exist.
+# PlasticIceSheet); PaleoEmu has no configuration (kryos builds its Fortran).
+# cism, pism and rembo1 join when their adapters exist.
 default_packages = [
     "insol",
     "fesm-utils",
@@ -30,6 +32,7 @@ default_packages = [
     "chion",
     "vilma2",
     "PlasticIceSheet",
+    "PaleoEmu",
 ]
 
 # Module dependencies are generated from src/ into config/deps.mk at configure
