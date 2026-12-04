@@ -1,0 +1,20 @@
+# cism: CISM (Glissade dycore), kryos' ice backend `cism`, from the fork fesmc/CISM
+# (branch kryos-api: upstream ESCOMP/CISM `trough` plus kryos' host interface
+# `cism_api`, kept minimal so the fork follows upstream).
+#
+# Clone-only (`config_style = "none"`): CISM is built by CMake with its own
+# per-machine scripts (cism/builds/<machine>/<machine>-cmake.sh, MPI and MKL),
+# not by configme; kryos links the result with `make kryos cism=1`.
+#
+# `clone_policy = "prompt"`: kryos builds without it (cism=0 by default), so
+# install asks before cloning (default no). Referenced from the kryos
+# orchestrator's `data_packages`, outside the build graph; kryos' manifest pins
+# the commit.
+
+[package]
+name = "cism"
+org = "fesmc"
+repo = "CISM"
+dir = "cism"
+config_style = "none"
+clone_policy = "prompt"

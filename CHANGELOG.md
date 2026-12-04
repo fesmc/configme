@@ -8,6 +8,14 @@ The project follows [semantic versioning](https://semver.org) loosely: minor
 for new capability, patch for fixes and refinements. Functionality changes are
 expected to come with a version bump.
 
+## 0.16.3
+
+### Added
+
+- Package `cism` (fesmc/CISM, the fork with kryos' host interface `cism_api`):
+  clone-only (CISM builds with CMake by its own scripts) with
+  `clone_policy = "prompt"`, in the `kryos` orchestrator's `data_packages`.
+
 ## 0.16.2
 
 ### Added

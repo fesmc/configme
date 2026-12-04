@@ -22,7 +22,7 @@ config_style = "makefile-template"
 # own `make kryos` builds the backend libraries (as yelmox does); configme
 # builds the packages with a [package.build] (fesm-utils, insol, chion,
 # PlasticIceSheet); PaleoEmu has no configuration (kryos builds its Fortran).
-# cism, pism and rembo1 join when their adapters exist.
+# pism and rembo1 join when their adapters exist.
 default_packages = [
     "insol",
     "fesm-utils",
@@ -34,6 +34,10 @@ default_packages = [
     "PlasticIceSheet",
     "PaleoEmu",
 ]
+
+# Clone-only repos outside the build graph: cism (the ice backend `cism`, built by
+# CMake with its own scripts; install asks before cloning, see packages/cism.toml).
+data_packages = ["cism"]
 
 # Module dependencies are generated from src/ into config/deps.mk at configure
 # time (kryos' config/Makefile includes it); no hand-written per-object rules.
